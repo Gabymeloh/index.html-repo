@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Welcome to MySite — a modern, accessible, and SEO-friendly web page built with HTML5." />
+  <meta name="keywords" content="HTML5, accessibility, SEO, semantic tags, web development" />
+  <meta name="author" content="Your Name" />
+  <title>MySite | Home</title>
+</head>
+<body>
+  <header role="banner">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about" accesskey="a">About</a></li>
+        <li><a href="#services" accesskey="s">Services</a></li>
+        <li><a href="#contact" accesskey="c">Contact</a></li>
+      </ul>
+    </nav>
+    <h1>Welcome to MySite</h1>
+    <p>Your go-to resource for modern web development tips and tutorials.</p>
+  </header>
+
+  <main role="main">
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We specialize in creating accessible, SEO-optimized websites using the latest HTML5 standards.</p>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <article>
+        <h3>Web Design</h3>
+        <p>Crafting visually appealing and user-friendly interfaces.</p>
+      </article>
+      <article>
+        <h3>Accessibility Audits</h3>
+        <p>Ensuring your site is usable by everyone, including those with disabilities.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form aria-label="Contact form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required aria-required="true" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required aria-required="true" />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 MySite. All rights reserved.</p>
+  </footer>
+</body>
+</html>
